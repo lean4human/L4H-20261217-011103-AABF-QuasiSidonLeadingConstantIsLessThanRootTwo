@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011103-AABF-QuasiSidonLeadingConstantIsLessThanRootTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "744cd51ebaddfdeccdae2828d103a0feffad350182fe5a3e48b0f5e1e5795d9a",
+      "source": {
+        "revision": "b0384a445b52155f9dcc69fd1188f7878010537b",
+        "path": "README.md",
+        "sha256": "656d74d0f6a5bd6426b44749bc080dee07c244ee95f9606c7bd8b1a8558103bc",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 2, printed p. 175 (PDF p. 5), paragraph beginning “The problem now remains”, specifically the sentence beginning “Perhaps”. The preceding construction on the same page specifies unordered pairs with equal indices allowed.",
+        "prior_credit": "Erdős gives a lower-bound construction by adjoining a reflection of a Sidon set. Erdős and Freud studied the quasi-Sidon problem. Pikhurko obtained an improved upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $C$ be the least upper bound of the attainable constants defined below. Is $C<\\sqrt{2}$?",
+          "title": "Erdős’s strict upper bound conjecture for the quasi-Sidon leading constant",
+          "value": "A strict upper bound would place the leading constant for near-distinct sums below Erdős’s proposed threshold by a positive gap."
+        },
+        "zh": {
+          "statement": "设 $C$ 为下文所定义的可达常数的上确界。是否有 $C<\\sqrt{2}$？",
+          "title": "埃尔德什关于准 Sidon 集首项常数的严格上界猜想",
+          "value": "严格上界将确定准 Sidon 首项常数与埃尔德什提出的临界值之间是否存在正的间距。"
+        }
+      }
+    }
+  }
 }
